@@ -37,9 +37,9 @@ Note: files 02-05 are the submitted versions, with the answer code commented out
 
 The model explains about 29% of the variance in math scores, which is what a linear model over demographic features gets on this dataset. A tree-based model and feature engineering on `ParentEduc` would be the next step.
 
-![Predicted vs actual math score](charts/predicted_vs_actual.png)
+![Predicted vs actual math score](predicted_vs_actual.png)
 
-![Feature correlation with MathScore](charts/feature_correlation.png)
+![Feature correlation with MathScore](feature_correlation.png)
 
 **Run it**
 
